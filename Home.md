@@ -11,4 +11,4 @@ Feature goals:
 
 This project is inspired by the numerous videos and tutorials on YouTube that showcase a very similar same set of features.
 
-I write about this project at my website: [jasonhermann.com/](https://jasonhermann.com/sudoku/solver/)
+I write about this project at my website: [jasonhermann.com/](https://jasonhermann.com/posts/sudoku-solver/)
